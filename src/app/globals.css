@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-green: #2F4F3E;
+  --color-green-soft: #6B8A75;
+  --color-oat: #E8DDC9;
+  --color-cream: #F7F3EB;
+  --color-terracotta: #B96F4C;
+  --color-charcoal: #2A2A2A;
+  --color-muted: #8A857A;
+  --font-serif: var(--font-crimson), ui-serif, Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html, body {
+  background: var(--color-cream);
+  color: var(--color-charcoal);
+  min-height: 100%;
+}
+body {
+  font-family: var(--font-sans);
+}
